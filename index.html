@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fraaz Ahmad — Portfolio</title>
+<style>
+    /* General reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+        background: #222;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 10;
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+    }
+    nav ul li {
+        margin-left: 20px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+    nav ul li a:hover {
+        color: #00bfff;
+    }
+
+    /* Hero Section */
+    .hero {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c') center/cover;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+    .hero img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 4px solid white;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+        margin-bottom: 20px;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        color: #ddd;
+    }
+
+    /* Section Styles */
+    section {
+        padding: 80px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+    section:nth-child(even) {
+        background: #f4f4f4;
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+    p {
+        text-align: center;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* Skills */
+    .skills-list {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    .skill {
+        background: #00bfff;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        transition: transform 0.3s;
+    }
+    .skill:hover {
+        transform: scale(1.1);
+    }
+/* Education Section */
+/* Education Section */
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+.education-item {
+    background: #f8f8f8;
+    padding: 20px;
+    border-left: 5px solid #00bfff;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+.education-item h3 {
+    margin-bottom: 8px;
+    color: #222;
+}
+.education-item p {
+    margin: 0;
+    color: #555;
+}
+
+/* Projects Section */
+#projects {
+    background-color: #f4f4f4;
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+.project-list {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+.project-list li {
+    background: #e6f7ff;
+    border-left: 5px solid #00bfff;
+    padding: 15px 20px;
+    margin: 10px 0;
+    text-align: left;
+    color: #444;
+    border-radius: 5px;
+}
+.project-list li strong {
+    color: #000;
+}
+
+
+    /* Contact */
+    .contact-info {
+        text-align: center;
+        margin-top: 20px;
+    }
+    .contact-info a {
+        color: #00bfff;
+        text-decoration: none;
+        font-weight: bold;
+    }
+ .linkedin-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #0077b5, #005983);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+.linkedin-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #005983, #0077b5);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Fraaz Ahmad</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero">
+    <img src="profile-pic.png" alt="Fraaz Ahmad">
+    <h1>Fraaz Ahmad</h1>
+    <p>Web Development Learner | HTML & CSS</p>
+</div>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>I'm new to HTML & CSS and learning development. Passionate about building creative and functional websites, one step at a time!</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript (Learning)</div>
+    </div>
+</section>
+
+<!-- Education / Learning Path Section -->
+<section id="education">
+    <h2>Education & Learning Path</h2>
+    <div class="education-list">
+        <div class="education-item">
+            <h3>HTML & CSS</h3>
+            <p>Currently learning how to build responsive and visually appealing websites using HTML and CSS.</p>
+        </div>
+        <div class="education-item">
+            <h3>JavaScript (Ongoing)</h3>
+            <p>Started exploring JavaScript to bring interactivity and logic to web pages.</p>
+        </div>
+        <div class="education-item">
+            <h3>Online Courses & Practice</h3>
+            <p>Following YouTube tutorials, interactive platforms like W3Schools to build skills through practice projects.</p>
+        </div>
+        <div class="education-item">
+            <h3>Formal Education</h3>
+            <p>Completed BS (Hons) Program back in 2021.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>Projects</h2>
+    <p>I'm currently learning front-end development and have started working on beginner-level projects to strengthen my skills. Here are some projects I aim to complete:</p>
+    <ul class="project-list">
+        <li><strong>Personal Portfolio:</strong> (✔️ Completed) A responsive website built using HTML and CSS to showcase my journey.</li>
+        <li><strong>To-Do List App:</strong> An interactive to-do list using HTML, CSS, and JavaScript for task tracking (Coming Soon)</li>
+        <li><strong>Responsive Landing Page:</strong> A clean, mobile-friendly landing page with animations and form elements.</li>
+        <li><strong>Image Gallery:</strong> A dynamic gallery with lightbox effects and category filters using JavaScript.</li>
+        <li><strong>Weather App (API):</strong> A small project to display live weather using a free API and JavaScript fetch (Planned)</li>
+    </ul>
+    <p>These projects will be added and updated as I continue learning and improving my development skills.</p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+        <p>Email: <a href="mailto:Fraazb69@gmail.com">Fraazb69@gmail.com</a></p>
+        <p>Phone: <a href="tel:+923316346289">+92 331 6346289</a></p>
+        <a href="https://www.linkedin.com/in/fraaz-ahmad-butt-0b9861233" target="_blank" class="linkedin-btn">Visit My LinkedIn</a>
+        
+    </div>
+</section>
+
+</body>
+</html>
